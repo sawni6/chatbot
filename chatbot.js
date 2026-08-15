@@ -1,3 +1,4 @@
+import "dotenv/config";
 import Groq from 'groq-sdk';
 import { tavily } from '@tavily/core';
 import NodeCache from 'node-cache';
